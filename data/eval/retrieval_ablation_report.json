@@ -1,32 +1,330 @@
 {
   "summary": {
     "BM25": {
-      "hit": 0.11764705882352941,
-      "recall": 0.058823529411764705,
-      "mrr": 0.041176470588235294,
-      "ndcg": 0.036708854117872815
+      "hit": 0.5077,
+      "recall": 0.4344,
+      "mrr": 0.3141,
+      "ndcg": 0.3304
     },
     "Vector": {
-      "hit": 0.17647058823529413,
-      "recall": 0.11764705882352941,
-      "mrr": 0.041176470588235294,
-      "ndcg": 0.05482014078913413
+      "hit": 0.5538,
+      "recall": 0.4321,
+      "mrr": 0.3618,
+      "ndcg": 0.3461
     },
     "Hybrid RRF": {
-      "hit": 0.11764705882352941,
-      "recall": 0.08823529411764706,
-      "mrr": 0.03137254901960784,
-      "ndcg": 0.04078978844807475
+      "hit": 0.5231,
+      "recall": 0.4423,
+      "mrr": 0.3567,
+      "ndcg": 0.3494
+    },
+    "Full (no field)": {
+      "hit": 1.0,
+      "recall": 0.8655,
+      "mrr": 0.9138,
+      "ndcg": 0.8446
     },
     "Full retrieval": {
       "hit": 1.0,
-      "recall": 0.8823529411764706,
-      "mrr": 0.9088235294117647,
-      "ndcg": 0.8215401040695584
+      "recall": 0.8625,
+      "mrr": 0.9062,
+      "ndcg": 0.8401
+    }
+  },
+  "by_category": {
+    "action_alias": {
+      "BM25": {
+        "hit": 0.7778,
+        "recall": 0.7778,
+        "mrr": 0.3222,
+        "ndcg": 0.4365
+      },
+      "Vector": {
+        "hit": 0.7778,
+        "recall": 0.7778,
+        "mrr": 0.4259,
+        "ndcg": 0.5172
+      },
+      "Hybrid RRF": {
+        "hit": 0.7778,
+        "recall": 0.7778,
+        "mrr": 0.4259,
+        "ndcg": 0.5172
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "action_exact": {
+      "BM25": {
+        "hit": 0.375,
+        "recall": 0.375,
+        "mrr": 0.1187,
+        "ndcg": 0.1811
+      },
+      "Vector": {
+        "hit": 0.5,
+        "recall": 0.5,
+        "mrr": 0.25,
+        "ndcg": 0.3115
+      },
+      "Hybrid RRF": {
+        "hit": 0.5,
+        "recall": 0.5,
+        "mrr": 0.1604,
+        "ndcg": 0.2436
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.9,
+        "ndcg": 0.9133
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.9,
+        "ndcg": 0.9133
+      }
+    },
+    "field_query": {
+      "BM25": {
+        "hit": 0.6,
+        "recall": 0.3467,
+        "mrr": 0.2067,
+        "ndcg": 0.1963
+      },
+      "Vector": {
+        "hit": 0.6,
+        "recall": 0.3067,
+        "mrr": 0.2333,
+        "ndcg": 0.1897
+      },
+      "Hybrid RRF": {
+        "hit": 0.6,
+        "recall": 0.3067,
+        "mrr": 0.24,
+        "ndcg": 0.1794
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.7467,
+        "mrr": 0.85,
+        "ndcg": 0.7422
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.7067,
+        "mrr": 0.75,
+        "ndcg": 0.6832
+      }
+    },
+    "filter_only": {
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "Vector": {
+        "hit": 0.25,
+        "recall": 0.0417,
+        "mrr": 0.125,
+        "ndcg": 0.0535
+      },
+      "Hybrid RRF": {
+        "hit": 0.25,
+        "recall": 0.0417,
+        "mrr": 0.0833,
+        "ndcg": 0.0424
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.469,
+        "mrr": 0.675,
+        "ndcg": 0.517
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.469,
+        "mrr": 0.675,
+        "ndcg": 0.517
+      }
+    },
+    "muscle_anatomy": {
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.8333,
+        "ndcg": 0.877
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "muscle_basic": {
+      "BM25": {
+        "hit": 0.3571,
+        "recall": 0.181,
+        "mrr": 0.1274,
+        "ndcg": 0.1168
+      },
+      "Vector": {
+        "hit": 0.2857,
+        "recall": 0.1738,
+        "mrr": 0.1393,
+        "ndcg": 0.1222
+      },
+      "Hybrid RRF": {
+        "hit": 0.2857,
+        "recall": 0.1595,
+        "mrr": 0.1452,
+        "ndcg": 0.1135
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.8143,
+        "mrr": 0.9286,
+        "ndcg": 0.7982
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.8143,
+        "mrr": 0.9286,
+        "ndcg": 0.7982
+      }
+    },
+    "muscle_filter": {
+      "BM25": {
+        "hit": 0.1,
+        "recall": 0.0667,
+        "mrr": 0.025,
+        "ndcg": 0.0384
+      },
+      "Vector": {
+        "hit": 0.3,
+        "recall": 0.125,
+        "mrr": 0.14,
+        "ndcg": 0.1036
+      },
+      "Hybrid RRF": {
+        "hit": 0.1,
+        "recall": 0.0667,
+        "mrr": 0.1,
+        "ndcg": 0.0704
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.875,
+        "mrr": 0.875,
+        "ndcg": 0.8223
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.875,
+        "mrr": 0.875,
+        "ndcg": 0.8223
+      }
+    },
+    "semantic_general": {
+      "BM25": {
+        "hit": 0.6667,
+        "recall": 0.4333,
+        "mrr": 0.6667,
+        "ndcg": 0.489
+      },
+      "Vector": {
+        "hit": 0.6667,
+        "recall": 0.2333,
+        "mrr": 0.4444,
+        "ndcg": 0.237
+      },
+      "Hybrid RRF": {
+        "hit": 0.6667,
+        "recall": 0.3833,
+        "mrr": 0.6667,
+        "ndcg": 0.439
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6667,
+        "mrr": 0.8333,
+        "ndcg": 0.6427
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6667,
+        "mrr": 0.8333,
+        "ndcg": 0.6427
+      }
+    },
+    "viewpoint_speaker": {
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.8889,
+        "mrr": 0.9259,
+        "ndcg": 0.8585
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.9444,
+        "ndcg": 0.9364
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.9444,
+        "mrr": 1.0,
+        "ndcg": 0.9434
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.9444,
+        "mrr": 1.0,
+        "ndcg": 0.9434
+      }
     }
   },
   "details": [
     {
+      "id": "r01",
+      "category": "action_exact",
       "question": "深蹲怎么做",
       "expected": [
         "action_杠铃高杠深蹲"
@@ -70,6 +368,19 @@
           "action_高脚杯深蹲"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃高杠深蹲",
+          "viewpoint_aa4f051af8f80795",
+          "action_杠铃低杠深蹲",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "action_杠铃前深蹲"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -85,6 +396,8 @@
       }
     },
     {
+      "id": "r02",
+      "category": "action_exact",
       "question": "平板杠铃卧推",
       "expected": [
         "action_平板杠铃卧推"
@@ -128,6 +441,19 @@
           "viewpoint_2c56faf2a7a1c7f7"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_平板杠铃卧推",
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21",
+          "viewpoint_6e4d032a6c016576",
+          "viewpoint_2c56faf2a7a1c7f7"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -143,6 +469,8 @@
       }
     },
     {
+      "id": "r03",
+      "category": "action_exact",
       "question": "卧推怎么做",
       "expected": [
         "action_平板哑铃卧推",
@@ -187,6 +515,19 @@
           "viewpoint_2c56faf2a7a1c7f7"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_平板杠铃卧推",
+          "viewpoint_198b709671049528",
+          "action_平板哑铃卧推",
+          "action_上斜哑铃卧推",
+          "action_下斜哑铃卧推"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -202,6 +543,8 @@
       }
     },
     {
+      "id": "r04",
+      "category": "action_exact",
       "question": "硬拉动作",
       "expected": [
         "action_传统硬拉"
@@ -245,6 +588,19 @@
           "viewpoint_bddfc5cdc667245e"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "action_罗马尼亚硬拉（杠铃）",
+          "viewpoint_b5234bf029308748",
+          "action_单腿罗马尼亚硬拉（哑铃）",
+          "action_脚垫高罗马尼亚硬拉",
+          "action_传统硬拉"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -260,6 +616,8 @@
       }
     },
     {
+      "id": "r05",
+      "category": "action_exact",
       "question": "引体向上",
       "expected": [
         "action_引体向上（宽握）"
@@ -303,6 +661,19 @@
           "action_引体向上（宽握）"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_引体向上（宽握）",
+          "viewpoint_ea9a260d86ccbcbb",
+          "action_引体向上（窄握反握）",
+          "viewpoint_b69b9fdbf43a5f57",
+          "viewpoint_ae04c8276787c5c9"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -318,6 +689,884 @@
       }
     },
     {
+      "id": "r06",
+      "category": "action_exact",
+      "question": "高脚杯深蹲怎么做",
+      "expected": [
+        "action_高脚杯深蹲"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b88e26667d0ff206",
+          "action_高脚杯深蹲",
+          "viewpoint_b73f352de7ee4170",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_5b0f47962b734ad4"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b88e26667d0ff206",
+          "action_高脚杯深蹲",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_5b0f47962b734ad4",
+          "viewpoint_b73f352de7ee4170"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b88e26667d0ff206",
+          "action_高脚杯深蹲",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_5b0f47962b734ad4",
+          "viewpoint_aa4f051af8f80795"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_高脚杯深蹲",
+          "viewpoint_b88e26667d0ff206",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_5b0f47962b734ad4",
+          "viewpoint_b73f352de7ee4170"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_高脚杯深蹲",
+          "viewpoint_b88e26667d0ff206",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_5b0f47962b734ad4",
+          "viewpoint_b73f352de7ee4170"
+        ]
+      }
+    },
+    {
+      "id": "r07",
+      "category": "action_exact",
+      "question": "保加利亚分腿蹲要点",
+      "expected": [
+        "action_保加利亚分腿蹲"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "ids": [
+          "viewpoint_395054e2a06a59a2",
+          "viewpoint_d481f5a88253529e",
+          "viewpoint_df8174c7c1ff5763",
+          "action_保加利亚分腿蹲",
+          "action_安德森深蹲（安全架底位启动深蹲）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "ids": [
+          "viewpoint_df8174c7c1ff5763",
+          "viewpoint_395054e2a06a59a2",
+          "viewpoint_d481f5a88253529e",
+          "action_保加利亚分腿蹲",
+          "viewpoint_93d9c13d3a789fc5"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "ids": [
+          "viewpoint_395054e2a06a59a2",
+          "viewpoint_df8174c7c1ff5763",
+          "viewpoint_d481f5a88253529e",
+          "action_保加利亚分腿蹲",
+          "viewpoint_93d9c13d3a789fc5"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_保加利亚分腿蹲",
+          "viewpoint_df8174c7c1ff5763",
+          "viewpoint_d481f5a88253529e",
+          "viewpoint_395054e2a06a59a2",
+          "viewpoint_93d9c13d3a789fc5"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_保加利亚分腿蹲",
+          "viewpoint_df8174c7c1ff5763",
+          "viewpoint_d481f5a88253529e",
+          "viewpoint_395054e2a06a59a2",
+          "viewpoint_93d9c13d3a789fc5"
+        ]
+      }
+    },
+    {
+      "id": "r08",
+      "category": "action_exact",
+      "question": "绳索面拉怎么做",
+      "expected": [
+        "action_绳索面拉"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "viewpoint_4611884c0ac697e6",
+          "viewpoint_c5263befccc3d171",
+          "viewpoint_ed03c9c973fa284e",
+          "viewpoint_f02e7e2c8859e910",
+          "action_绳索面拉"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_绳索面拉",
+          "viewpoint_ed03c9c973fa284e",
+          "viewpoint_f02e7e2c8859e910",
+          "viewpoint_4611884c0ac697e6",
+          "viewpoint_c5263befccc3d171"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "ids": [
+          "viewpoint_4611884c0ac697e6",
+          "viewpoint_ed03c9c973fa284e",
+          "action_绳索面拉",
+          "viewpoint_c5263befccc3d171",
+          "viewpoint_f02e7e2c8859e910"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_绳索面拉",
+          "viewpoint_f02e7e2c8859e910",
+          "viewpoint_ed03c9c973fa284e",
+          "viewpoint_4611884c0ac697e6",
+          "viewpoint_c5263befccc3d171"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_绳索面拉",
+          "viewpoint_f02e7e2c8859e910",
+          "viewpoint_ed03c9c973fa284e",
+          "viewpoint_4611884c0ac697e6",
+          "viewpoint_c5263befccc3d171"
+        ]
+      }
+    },
+    {
+      "id": "r09",
+      "category": "action_alias",
+      "question": "海豹划船怎么做",
+      "expected": [
+        "action_海豹划船（开肘）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_db47d165e6d37529",
+          "action_海豹划船（开肘）",
+          "viewpoint_3e37b325020edabc",
+          "viewpoint_bcfa73812f8d1cbb",
+          "viewpoint_686c7f308ff2ac69"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_db47d165e6d37529",
+          "action_海豹划船（开肘）",
+          "viewpoint_ed62f79e8fa6f1bc",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_39395129fc0e4589"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_db47d165e6d37529",
+          "action_海豹划船（开肘）",
+          "viewpoint_ed62f79e8fa6f1bc",
+          "viewpoint_3e37b325020edabc",
+          "action_Pendlay划船（垫高版）"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_海豹划船（开肘）",
+          "viewpoint_db47d165e6d37529",
+          "viewpoint_ed62f79e8fa6f1bc",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_39395129fc0e4589"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_海豹划船（开肘）",
+          "viewpoint_db47d165e6d37529",
+          "viewpoint_ed62f79e8fa6f1bc",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_39395129fc0e4589"
+        ]
+      }
+    },
+    {
+      "id": "r10",
+      "category": "action_alias",
+      "question": "Pendlay划船要点",
+      "expected": [
+        "action_Pendlay划船（垫高版）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b693c398c2909948",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_bcfa73812f8d1cbb",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_a5e8786928812d0a"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b693c398c2909948",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_da2e391889e2092e",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_64c5bf8dbea5f455"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_b693c398c2909948",
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_da2e391889e2092e",
+          "viewpoint_bcfa73812f8d1cbb"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_b693c398c2909948",
+          "viewpoint_da2e391889e2092e",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_64c5bf8dbea5f455"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_Pendlay划船（垫高版）",
+          "viewpoint_b693c398c2909948",
+          "viewpoint_da2e391889e2092e",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_64c5bf8dbea5f455"
+        ]
+      }
+    },
+    {
+      "id": "r11",
+      "category": "action_alias",
+      "question": "Deficit RDL怎么做",
+      "expected": [
+        "action_脚垫高罗马尼亚硬拉"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_289332d728a587da",
+          "viewpoint_b693c398c2909948",
+          "viewpoint_634da485154c6c88",
+          "viewpoint_2e8015b34fc0f933",
+          "viewpoint_4611884c0ac697e6"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_c2a96e0226f963d5",
+          "viewpoint_d63e3b74b2d86430",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_1d982b301757ff16"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_289332d728a587da",
+          "viewpoint_c2a96e0226f963d5",
+          "viewpoint_b693c398c2909948",
+          "viewpoint_d63e3b74b2d86430"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_脚垫高罗马尼亚硬拉",
+          "viewpoint_289332d728a587da",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_c2a96e0226f963d5",
+          "viewpoint_d63e3b74b2d86430"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_脚垫高罗马尼亚硬拉",
+          "viewpoint_289332d728a587da",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_c2a96e0226f963d5",
+          "viewpoint_d63e3b74b2d86430"
+        ]
+      }
+    },
+    {
+      "id": "r12",
+      "category": "action_alias",
+      "question": "澳式引体怎么做",
+      "expected": [
+        "action_澳式引体（史密斯反向划船）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_39395129fc0e4589",
+          "action_澳式引体（史密斯反向划船）",
+          "viewpoint_355b80a819419328",
+          "viewpoint_d84810649f205217",
+          "muscle_背阔肌"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_澳式引体（史密斯反向划船）",
+          "viewpoint_39395129fc0e4589",
+          "action_引体向上（宽握）",
+          "viewpoint_355b80a819419328",
+          "viewpoint_b69b9fdbf43a5f57"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_澳式引体（史密斯反向划船）",
+          "viewpoint_39395129fc0e4589",
+          "viewpoint_355b80a819419328",
+          "action_引体向上（宽握）",
+          "viewpoint_d84810649f205217"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_澳式引体（史密斯反向划船）",
+          "viewpoint_39395129fc0e4589",
+          "action_引体向上（宽握）",
+          "viewpoint_355b80a819419328",
+          "viewpoint_b69b9fdbf43a5f57"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_澳式引体（史密斯反向划船）",
+          "viewpoint_39395129fc0e4589",
+          "action_引体向上（宽握）",
+          "viewpoint_355b80a819419328",
+          "viewpoint_b69b9fdbf43a5f57"
+        ]
+      }
+    },
+    {
+      "id": "r13",
+      "category": "action_alias",
+      "question": "农夫行走怎么练",
+      "expected": [
+        "action_杠铃农夫行走"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_acdc55f70bf17824",
+          "action_杠铃农夫行走",
+          "viewpoint_4771d9c02c7a89da",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_哑铃箭步蹲（行走箭步蹲）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_acdc55f70bf17824",
+          "action_杠铃农夫行走",
+          "viewpoint_2e8015b34fc0f933",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_2a419970313392a2"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_acdc55f70bf17824",
+          "action_杠铃农夫行走",
+          "viewpoint_2e8015b34fc0f933",
+          "viewpoint_4771d9c02c7a89da",
+          "viewpoint_83272555dd11378a"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃农夫行走",
+          "viewpoint_acdc55f70bf17824",
+          "viewpoint_2e8015b34fc0f933",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_2a419970313392a2"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃农夫行走",
+          "viewpoint_acdc55f70bf17824",
+          "viewpoint_2e8015b34fc0f933",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_2a419970313392a2"
+        ]
+      }
+    },
+    {
+      "id": "r14",
+      "category": "action_alias",
+      "question": "窄距卧推怎么做",
+      "expected": [
+        "action_窄距杠铃卧推"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "action_窄距杠铃卧推",
+          "viewpoint_5d07ecfad0eaa51e",
+          "action_窄距俯卧撑",
+          "viewpoint_3cbccc2b6f964bb4"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "action_窄距杠铃卧推",
+          "viewpoint_240b688511af297c",
+          "viewpoint_5d07ecfad0eaa51e",
+          "viewpoint_ee22cc7647f5d449"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "action_窄距杠铃卧推",
+          "viewpoint_5d07ecfad0eaa51e",
+          "viewpoint_240b688511af297c",
+          "action_窄距俯卧撑"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_窄距杠铃卧推",
+          "viewpoint_1a6c33f55006a2ca",
+          "viewpoint_240b688511af297c",
+          "viewpoint_5d07ecfad0eaa51e",
+          "viewpoint_ee22cc7647f5d449"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_窄距杠铃卧推",
+          "viewpoint_1a6c33f55006a2ca",
+          "viewpoint_240b688511af297c",
+          "viewpoint_5d07ecfad0eaa51e",
+          "viewpoint_ee22cc7647f5d449"
+        ]
+      }
+    },
+    {
+      "id": "r15",
+      "category": "action_alias",
+      "question": "锤式弯举要点",
+      "expected": [
+        "action_锤式弯举（哑铃）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "viewpoint_d9c5d3a8efaba464",
+          "viewpoint_c541baca04471b2d",
+          "viewpoint_54ce174661cc6126",
+          "viewpoint_7f2624da9d5b0881",
+          "action_锤式弯举（哑铃）"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_7f2624da9d5b0881",
+          "viewpoint_54ce174661cc6126",
+          "viewpoint_d9c5d3a8efaba464",
+          "viewpoint_c541baca04471b2d",
+          "viewpoint_d12adcad54170c1d"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d9c5d3a8efaba464",
+          "viewpoint_7f2624da9d5b0881",
+          "viewpoint_54ce174661cc6126",
+          "viewpoint_c541baca04471b2d",
+          "viewpoint_d12adcad54170c1d"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_锤式弯举（哑铃）",
+          "viewpoint_7f2624da9d5b0881",
+          "viewpoint_54ce174661cc6126",
+          "viewpoint_d9c5d3a8efaba464",
+          "viewpoint_c541baca04471b2d"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_锤式弯举（哑铃）",
+          "viewpoint_7f2624da9d5b0881",
+          "viewpoint_54ce174661cc6126",
+          "viewpoint_d9c5d3a8efaba464",
+          "viewpoint_c541baca04471b2d"
+        ]
+      }
+    },
+    {
+      "id": "r16",
+      "category": "action_alias",
+      "question": "负重引体向上怎么做",
+      "expected": [
+        "action_引体向上（宽握）"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_c73bfa94bff74b5c",
+          "viewpoint_355b80a819419328",
+          "action_双杠臂屈伸（侧重胸）",
+          "viewpoint_b69b9fdbf43a5f57",
+          "viewpoint_e828c7b6cadc1d03"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_c73bfa94bff74b5c",
+          "action_引体向上（宽握）",
+          "viewpoint_b69b9fdbf43a5f57",
+          "action_辅助引体向上（器械）",
+          "action_澳式引体（史密斯反向划船）"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "ids": [
+          "viewpoint_c73bfa94bff74b5c",
+          "viewpoint_b69b9fdbf43a5f57",
+          "action_引体向上（宽握）",
+          "viewpoint_355b80a819419328",
+          "action_双杠臂屈伸（侧重胸）"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_引体向上（宽握）",
+          "viewpoint_ea9a260d86ccbcbb",
+          "viewpoint_ae04c8276787c5c9",
+          "viewpoint_6729106c1d46ce19",
+          "viewpoint_355b80a819419328"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_引体向上（宽握）",
+          "viewpoint_ea9a260d86ccbcbb",
+          "viewpoint_ae04c8276787c5c9",
+          "viewpoint_6729106c1d46ce19",
+          "viewpoint_355b80a819419328"
+        ]
+      }
+    },
+    {
+      "id": "r17",
+      "category": "action_alias",
+      "question": "器械推胸怎么做",
+      "expected": [
+        "action_坐姿器械推胸"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "viewpoint_706df1fb3a10cb16",
+          "viewpoint_c2949e9fac41ef13",
+          "action_倒蹬提踵",
+          "viewpoint_755fc01ffd1d8aaa",
+          "action_坐姿器械推胸"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "ids": [
+          "action_绳索推胸",
+          "viewpoint_706df1fb3a10cb16",
+          "action_坐姿器械推胸",
+          "viewpoint_755fc01ffd1d8aaa",
+          "viewpoint_4a92ce4bb9808683"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_706df1fb3a10cb16",
+          "action_坐姿器械推胸",
+          "viewpoint_755fc01ffd1d8aaa",
+          "action_绳索推胸",
+          "viewpoint_c2949e9fac41ef13"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_坐姿器械推胸",
+          "viewpoint_c2949e9fac41ef13",
+          "viewpoint_706df1fb3a10cb16",
+          "action_绳索推胸",
+          "viewpoint_755fc01ffd1d8aaa"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_坐姿器械推胸",
+          "viewpoint_c2949e9fac41ef13",
+          "viewpoint_706df1fb3a10cb16",
+          "action_绳索推胸",
+          "viewpoint_755fc01ffd1d8aaa"
+        ]
+      }
+    },
+    {
+      "id": "r18",
+      "category": "muscle_basic",
       "question": "怎么练上胸",
       "expected": [
         "action_上斜哑铃卧推",
@@ -362,6 +1611,19 @@
           "viewpoint_ed1f5926888667a5"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_上斜哑铃卧推",
+          "action_上斜哑铃飞鸟",
+          "action_绳索夹胸（低位）",
+          "action_哑铃前平举",
+          "action_杠铃前平举"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -377,6 +1639,8 @@
       }
     },
     {
+      "id": "r19",
+      "category": "muscle_basic",
       "question": "练胸的动作",
       "expected": [
         "action_平板杠铃卧推",
@@ -421,6 +1685,19 @@
           "action_绳索推胸"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_平板杠铃卧推",
+          "action_平板哑铃卧推",
+          "action_蝴蝶机夹胸",
+          "action_俯卧撑（标准）",
+          "action_宽距俯卧撑"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -436,6 +1713,8 @@
       }
     },
     {
+      "id": "r20",
+      "category": "muscle_basic",
       "question": "二头怎么练",
       "expected": [
         "action_杠铃弯举（站姿）",
@@ -480,6 +1759,19 @@
           "action_集中弯举"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_杠铃弯举（站姿）",
+          "action_哑铃交替弯举",
+          "action_牧师凳弯举",
+          "action_集中弯举",
+          "action_绳索弯举（直杆）"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -495,6 +1787,8 @@
       }
     },
     {
+      "id": "r21",
+      "category": "muscle_basic",
       "question": "三头的动作",
       "expected": [
         "action_仰卧杠铃臂屈伸（碎颅者）",
@@ -539,6 +1833,19 @@
           "action_坐姿器械肩推举"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_绳索下压（直杆）",
+          "action_绳索下压（V型杆）",
+          "action_仰卧杠铃臂屈伸（碎颅者）",
+          "action_哑铃颈后臂屈伸（站姿）",
+          "action_俯身哑铃臂屈伸"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -554,6 +1861,8 @@
       }
     },
     {
+      "id": "r22",
+      "category": "muscle_basic",
       "question": "后束怎么练",
       "expected": [
         "action_俯身哑铃反向飞鸟",
@@ -598,6 +1907,19 @@
           "viewpoint_ed03c9c973fa284e"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "action_俯身哑铃反向飞鸟",
+          "action_绳索反向飞鸟",
+          "action_器械反向飞鸟",
+          "action_俯身Y举",
+          "action_海豹划船（开肘）"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 0.5,
@@ -613,8 +1935,11 @@
       }
     },
     {
+      "id": "r23",
+      "category": "muscle_basic",
       "question": "练臀的动作",
       "expected": [
+        "action_单腿臀推",
         "action_坐姿腿外展器械",
         "action_杠铃臀推"
       ],
@@ -633,9 +1958,9 @@
       },
       "Vector": {
         "hit": 1.0,
-        "recall": 0.5,
+        "recall": 0.3333333333333333,
         "mrr": 0.25,
-        "ndcg": 0.2640681225725909,
+        "ndcg": 0.20210734650054757,
         "ids": [
           "viewpoint_1e36e5806752d97d",
           "viewpoint_b777b2b0feab016b",
@@ -657,21 +1982,36 @@
           "viewpoint_351b891720c558f4"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7653606369886217,
+        "ids": [
+          "action_杠铃臀推",
+          "action_单腿臀推",
+          "action_坐姿腿内收器械",
+          "action_史密斯机臀推",
+          "action_杠铃低杠深蹲"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
-        "recall": 0.5,
-        "mrr": 0.25,
-        "ndcg": 0.2640681225725909,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7653606369886217,
         "ids": [
-          "viewpoint_1e36e5806752d97d",
-          "viewpoint_b777b2b0feab016b",
-          "viewpoint_351b891720c558f4",
           "action_杠铃臀推",
-          "viewpoint_087fd6ae2839a91b"
+          "action_单腿臀推",
+          "action_坐姿腿内收器械",
+          "action_史密斯机臀推",
+          "action_杠铃低杠深蹲"
         ]
       }
     },
     {
+      "id": "r24",
+      "category": "muscle_basic",
       "question": "股四怎么练",
       "expected": [
         "action_杠铃高杠深蹲",
@@ -716,6 +2056,19 @@
           "viewpoint_a1915e5a2fafacbb"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃高杠深蹲",
+          "action_腿举",
+          "action_哈克深蹲（正向）",
+          "action_腿屈伸",
+          "action_坐姿腿内收器械"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -731,6 +2084,8 @@
       }
     },
     {
+      "id": "r25",
+      "category": "muscle_basic",
       "question": "腹肌怎么练",
       "expected": [
         "action_卷腹",
@@ -775,6 +2130,19 @@
           "viewpoint_db9cc7acc75afad2"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "action_卷腹",
+          "action_反向卷腹",
+          "action_悬垂屈膝举腿",
+          "action_绳索卷腹",
+          "action_杠铃前深蹲"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 0.5,
@@ -790,182 +2158,8 @@
       }
     },
     {
-      "question": "没器械怎么练背",
-      "expected": [
-        "action_引体向上（宽握）"
-      ],
-      "BM25": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "viewpoint_ed62f79e8fa6f1bc",
-          "viewpoint_de6b4d3add5158b5",
-          "viewpoint_db9cc7acc75afad2",
-          "viewpoint_d61c187f57e5fc9d",
-          "action_器械高位划船"
-        ]
-      },
-      "Vector": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "viewpoint_b69b9fdbf43a5f57",
-          "viewpoint_3e37b325020edabc",
-          "viewpoint_9c3924cdcad4b716",
-          "action_器械高位划船",
-          "action_坐姿绳索划船（窄握V把）"
-        ]
-      },
-      "Hybrid RRF": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "action_器械高位划船",
-          "viewpoint_b69b9fdbf43a5f57",
-          "viewpoint_ed62f79e8fa6f1bc",
-          "viewpoint_3e37b325020edabc",
-          "viewpoint_de6b4d3add5158b5"
-        ]
-      },
-      "Full retrieval": {
-        "hit": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "ndcg": 1.0,
-        "ids": [
-          "action_引体向上（宽握）",
-          "action_引体向上（窄握反握）",
-          "action_山羊挺身（背伸）",
-          "action_高位下拉（窄握V把）",
-          "action_高位下拉（宽握正手）"
-        ]
-      }
-    },
-    {
-      "question": "家里没哑铃怎么练胸",
-      "expected": [
-        "action_俯卧撑（标准）",
-        "action_宽距俯卧撑"
-      ],
-      "BM25": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "viewpoint_de6b4d3add5158b5",
-          "viewpoint_16929b5cbfa681db",
-          "action_上斜哑铃卧推",
-          "action_平板哑铃卧推",
-          "viewpoint_50771df8e34f45d8"
-        ]
-      },
-      "Vector": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "viewpoint_4b8889a0802d7248",
-          "action_平板哑铃卧推",
-          "action_上斜哑铃卧推",
-          "viewpoint_16929b5cbfa681db",
-          "action_下斜哑铃卧推"
-        ]
-      },
-      "Hybrid RRF": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "action_平板哑铃卧推",
-          "viewpoint_16929b5cbfa681db",
-          "action_上斜哑铃卧推",
-          "viewpoint_4b8889a0802d7248",
-          "viewpoint_de6b4d3add5158b5"
-        ]
-      },
-      "Full retrieval": {
-        "hit": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "ndcg": 1.0,
-        "ids": [
-          "action_俯卧撑（标准）",
-          "action_宽距俯卧撑",
-          "action_窄距俯卧撑",
-          "viewpoint_4b8889a0802d7248",
-          "viewpoint_16929b5cbfa681db"
-        ]
-      }
-    },
-    {
-      "question": "新手练腿的动作",
-      "expected": [
-        "action_杠铃高杠深蹲",
-        "action_腿举"
-      ],
-      "BM25": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "action_坐姿器械肩推举",
-          "viewpoint_268f8659d191afe1",
-          "action_悬垂屈膝举腿",
-          "viewpoint_b88e26667d0ff206",
-          "viewpoint_6e43b913f992d67e"
-        ]
-      },
-      "Vector": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "viewpoint_93d9c13d3a789fc5",
-          "viewpoint_e5b46688e78b0bc6",
-          "action_悬垂屈膝举腿",
-          "viewpoint_cc3239fe9716fbdc",
-          "viewpoint_4771d9c02c7a89da"
-        ]
-      },
-      "Hybrid RRF": {
-        "hit": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "ndcg": 0.0,
-        "ids": [
-          "action_悬垂屈膝举腿",
-          "viewpoint_93d9c13d3a789fc5",
-          "action_坐姿器械肩推举",
-          "viewpoint_e5b46688e78b0bc6",
-          "viewpoint_268f8659d191afe1"
-        ]
-      },
-      "Full retrieval": {
-        "hit": 1.0,
-        "recall": 0.5,
-        "mrr": 1.0,
-        "ndcg": 0.6131471927654584,
-        "ids": [
-          "action_腿举",
-          "action_腿屈伸",
-          "action_坐姿腿内收器械",
-          "action_俯卧腿弯举",
-          "action_坐姿腿弯举"
-        ]
-      }
-    },
-    {
+      "id": "r26",
+      "category": "muscle_basic",
       "question": "练小腿的动作",
       "expected": [
         "action_坐姿提踵",
@@ -1010,6 +2204,19 @@
           "viewpoint_f02e7e2c8859e910"
         ]
       },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8772153153380493,
+        "ids": [
+          "action_坐姿提踵",
+          "action_坐姿腿内收器械",
+          "viewpoint_9091d8eaabe64db0",
+          "action_站姿提踵",
+          "action_俯卧腿弯举"
+        ]
+      },
       "Full retrieval": {
         "hit": 1.0,
         "recall": 1.0,
@@ -1021,6 +2228,2911 @@
           "viewpoint_9091d8eaabe64db0",
           "action_站姿提踵",
           "action_俯卧腿弯举"
+        ]
+      }
+    },
+    {
+      "id": "r27",
+      "category": "muscle_basic",
+      "question": "腘绳肌怎么练",
+      "expected": [
+        "action_俯卧腿弯举",
+        "action_坐姿腿弯举",
+        "action_罗马尼亚硬拉（杠铃）"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_875d0f215266b7d3",
+          "viewpoint_cbe8add0991b355f",
+          "action_北欧挺（北欧离心）",
+          "viewpoint_72cd51189fcd2619",
+          "action_腿举"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_北欧挺（北欧离心）",
+          "viewpoint_875d0f215266b7d3",
+          "viewpoint_e663faa7443294c3",
+          "action_绳索侧平举",
+          "viewpoint_f0287ca3b6807501"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_875d0f215266b7d3",
+          "action_北欧挺（北欧离心）",
+          "viewpoint_cbe8add0991b355f",
+          "viewpoint_e663faa7443294c3",
+          "action_绳索侧平举"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7653606369886217,
+        "ids": [
+          "action_俯卧腿弯举",
+          "action_坐姿腿弯举",
+          "action_坐姿腿内收器械",
+          "action_杠铃低杠深蹲",
+          "action_哈克深蹲（反向）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7653606369886217,
+        "ids": [
+          "action_俯卧腿弯举",
+          "action_坐姿腿弯举",
+          "action_坐姿腿内收器械",
+          "action_杠铃低杠深蹲",
+          "action_哈克深蹲（反向）"
+        ]
+      }
+    },
+    {
+      "id": "r28",
+      "category": "muscle_basic",
+      "question": "前锯肌怎么练",
+      "expected": [
+        "action_前锯肌绳索前推（Serratus Punch）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "muscle_前锯肌",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_哈克深蹲（正向）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "muscle_前锯肌",
+          "viewpoint_5ea908b6dec66391",
+          "viewpoint_2a419970313392a2"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "muscle_前锯肌",
+          "viewpoint_5ea908b6dec66391",
+          "viewpoint_d61c187f57e5fc9d"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "viewpoint_524401f78467106a",
+          "muscle_前锯肌",
+          "viewpoint_5ea908b6dec66391",
+          "viewpoint_2a419970313392a2"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "viewpoint_524401f78467106a",
+          "muscle_前锯肌",
+          "viewpoint_5ea908b6dec66391",
+          "viewpoint_2a419970313392a2"
+        ]
+      }
+    },
+    {
+      "id": "r29",
+      "category": "muscle_basic",
+      "question": "中束怎么练",
+      "expected": [
+        "action_哑铃侧平举",
+        "action_器械侧平举",
+        "action_绳索侧平举"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d61c187f57e5fc9d",
+          "muscle_胸大肌中束",
+          "action_阿诺德推举",
+          "action_俯身Y举",
+          "muscle_三角肌中束"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_单臂哑铃侧平举",
+          "action_绳索反向飞鸟",
+          "viewpoint_7029db5198d042ab",
+          "action_器械反向飞鸟",
+          "muscle_胸大肌中束"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "muscle_胸大肌中束",
+          "action_单臂哑铃侧平举",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_绳索反向飞鸟",
+          "viewpoint_7029db5198d042ab"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_哑铃侧平举",
+          "action_绳索侧平举",
+          "action_器械侧平举",
+          "action_单臂哑铃侧平举",
+          "action_站姿杠铃推举（颈前推）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_哑铃侧平举",
+          "action_绳索侧平举",
+          "action_器械侧平举",
+          "action_单臂哑铃侧平举",
+          "action_站姿杠铃推举（颈前推）"
+        ]
+      }
+    },
+    {
+      "id": "r30",
+      "category": "muscle_basic",
+      "question": "背阔肌怎么练",
+      "expected": [
+        "action_单臂哑铃划船",
+        "action_坐姿绳索划船（窄握V把）",
+        "action_引体向上（宽握）",
+        "action_高位下拉（宽握正手）",
+        "action_高位下拉（窄握V把）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.14606834984270645,
+        "ids": [
+          "viewpoint_d61c187f57e5fc9d",
+          "viewpoint_a8aad58fe9731dd7",
+          "muscle_大圆肌",
+          "action_高位下拉（窄握V把）",
+          "viewpoint_306b0f95ef50f13a"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.6,
+        "mrr": 1.0,
+        "ndcg": 0.639945385422766,
+        "ids": [
+          "action_高位下拉（窄握V把）",
+          "muscle_背阔肌",
+          "action_坐姿绳索划船（窄握V把）",
+          "action_坐姿绳索划船（宽握）",
+          "action_引体向上（宽握）"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.4703652827859579,
+        "ids": [
+          "action_高位下拉（窄握V把）",
+          "viewpoint_d61c187f57e5fc9d",
+          "muscle_背阔肌",
+          "viewpoint_a8aad58fe9731dd7",
+          "action_坐姿绳索划船（窄握V把）"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.38356636737133565,
+        "ids": [
+          "action_辅助引体向上（器械）",
+          "action_坐姿绳索划船（窄握V把）",
+          "action_高位下拉（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.38356636737133565,
+        "ids": [
+          "action_辅助引体向上（器械）",
+          "action_坐姿绳索划船（窄握V把）",
+          "action_高位下拉（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压"
+        ]
+      }
+    },
+    {
+      "id": "r31",
+      "category": "muscle_basic",
+      "question": "竖脊肌怎么练",
+      "expected": [
+        "action_传统硬拉",
+        "action_山羊挺身（背伸）",
+        "action_罗马尼亚硬拉（杠铃）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "ids": [
+          "muscle_竖脊肌",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_传统硬拉",
+          "action_相扑硬拉",
+          "action_哑铃硬拉"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "muscle_竖脊肌",
+          "action_杠铃耸肩",
+          "action_坐姿绳索划船（宽握）",
+          "action_绳索面拉",
+          "action_T杠划船"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.2,
+        "ndcg": 0.18154179253735267,
+        "ids": [
+          "muscle_竖脊肌",
+          "action_杠铃耸肩",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_坐姿绳索划船（宽握）",
+          "action_传统硬拉"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 0.5,
+        "ndcg": 0.4776237035032179,
+        "ids": [
+          "action_T杠划船",
+          "action_山羊挺身（背伸）",
+          "action_相扑硬拉",
+          "action_哑铃硬拉",
+          "action_传统硬拉"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 0.5,
+        "ndcg": 0.4776237035032179,
+        "ids": [
+          "action_T杠划船",
+          "action_山羊挺身（背伸）",
+          "action_相扑硬拉",
+          "action_哑铃硬拉",
+          "action_传统硬拉"
+        ]
+      }
+    },
+    {
+      "id": "r32",
+      "category": "muscle_filter",
+      "question": "没器械怎么练背",
+      "expected": [
+        "action_山羊挺身（背伸）",
+        "action_引体向上（宽握）"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_ed62f79e8fa6f1bc",
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_器械高位划船"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_b69b9fdbf43a5f57",
+          "viewpoint_3e37b325020edabc",
+          "viewpoint_9c3924cdcad4b716",
+          "action_器械高位划船",
+          "action_坐姿绳索划船（窄握V把）"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_器械高位划船",
+          "viewpoint_b69b9fdbf43a5f57",
+          "viewpoint_ed62f79e8fa6f1bc",
+          "viewpoint_3e37b325020edabc",
+          "viewpoint_de6b4d3add5158b5"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）",
+          "action_山羊挺身（背伸）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）",
+          "action_山羊挺身（背伸）"
+        ]
+      }
+    },
+    {
+      "id": "r33",
+      "category": "muscle_filter",
+      "question": "家里没哑铃怎么练胸",
+      "expected": [
+        "action_俯卧撑（标准）",
+        "action_宽距俯卧撑"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_16929b5cbfa681db",
+          "action_上斜哑铃卧推",
+          "action_平板哑铃卧推",
+          "viewpoint_50771df8e34f45d8"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_4b8889a0802d7248",
+          "action_平板哑铃卧推",
+          "action_上斜哑铃卧推",
+          "viewpoint_16929b5cbfa681db",
+          "action_下斜哑铃卧推"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_平板哑铃卧推",
+          "viewpoint_16929b5cbfa681db",
+          "action_上斜哑铃卧推",
+          "viewpoint_4b8889a0802d7248",
+          "viewpoint_de6b4d3add5158b5"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_俯卧撑（标准）",
+          "action_宽距俯卧撑",
+          "action_窄距俯卧撑"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_俯卧撑（标准）",
+          "action_宽距俯卧撑",
+          "action_窄距俯卧撑"
+        ]
+      }
+    },
+    {
+      "id": "r34",
+      "category": "muscle_filter",
+      "question": "新手练腿的动作",
+      "expected": [
+        "action_腿举",
+        "action_腿屈伸"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_坐姿器械肩推举",
+          "viewpoint_268f8659d191afe1",
+          "action_悬垂屈膝举腿",
+          "viewpoint_b88e26667d0ff206",
+          "viewpoint_6e43b913f992d67e"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_93d9c13d3a789fc5",
+          "viewpoint_e5b46688e78b0bc6",
+          "action_悬垂屈膝举腿",
+          "viewpoint_cc3239fe9716fbdc",
+          "viewpoint_4771d9c02c7a89da"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_悬垂屈膝举腿",
+          "viewpoint_93d9c13d3a789fc5",
+          "action_坐姿器械肩推举",
+          "viewpoint_e5b46688e78b0bc6",
+          "viewpoint_268f8659d191afe1"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_腿举",
+          "action_腿屈伸",
+          "action_坐姿腿内收器械",
+          "action_俯卧腿弯举",
+          "action_坐姿腿弯举"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_腿举",
+          "action_腿屈伸",
+          "action_坐姿腿内收器械",
+          "action_俯卧腿弯举",
+          "action_坐姿腿弯举"
+        ]
+      }
+    },
+    {
+      "id": "r35",
+      "category": "muscle_filter",
+      "question": "用哑铃怎么练胸",
+      "expected": [
+        "action_上斜哑铃卧推",
+        "action_上斜哑铃飞鸟",
+        "action_平板哑铃卧推"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 0.25,
+        "ndcg": 0.38364913903790027,
+        "ids": [
+          "action_绳索夹胸（低位）",
+          "viewpoint_16929b5cbfa681db",
+          "viewpoint_de6b4d3add5158b5",
+          "action_上斜哑铃卧推",
+          "action_平板哑铃卧推"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7039180890341347,
+        "ids": [
+          "action_平板哑铃卧推",
+          "viewpoint_4b8889a0802d7248",
+          "action_上斜哑铃卧推",
+          "action_哑铃前平举",
+          "viewpoint_16929b5cbfa681db"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7039180890341347,
+        "ids": [
+          "action_平板哑铃卧推",
+          "viewpoint_16929b5cbfa681db",
+          "action_上斜哑铃卧推",
+          "action_绳索夹胸（低位）",
+          "viewpoint_4b8889a0802d7248"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_平板哑铃卧推",
+          "action_上斜哑铃卧推",
+          "action_上斜哑铃飞鸟",
+          "action_下斜哑铃卧推",
+          "action_下斜哑铃飞鸟"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_平板哑铃卧推",
+          "action_上斜哑铃卧推",
+          "action_上斜哑铃飞鸟",
+          "action_下斜哑铃卧推",
+          "action_下斜哑铃飞鸟"
+        ]
+      }
+    },
+    {
+      "id": "r36",
+      "category": "muscle_filter",
+      "question": "用绳索怎么练背",
+      "expected": [
+        "action_坐姿绳索划船（宽握）",
+        "action_坐姿绳索划船（窄握V把）",
+        "action_直臂绳索下压"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_c5263befccc3d171",
+          "viewpoint_4667a5bba9bdbee3",
+          "viewpoint_ed03c9c973fa284e",
+          "action_绳索夹胸（低位）",
+          "viewpoint_a22586413faf391b"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_a6bb815d41d9cea2",
+          "viewpoint_5e48a47994884d5b",
+          "viewpoint_4d486d7627bbc916",
+          "action_绳索侧平举",
+          "viewpoint_3e37b325020edabc"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_a6bb815d41d9cea2",
+          "viewpoint_c5263befccc3d171",
+          "viewpoint_5e48a47994884d5b",
+          "viewpoint_4667a5bba9bdbee3",
+          "viewpoint_4d486d7627bbc916"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9060254355346823,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压",
+          "action_坐姿绳索划船（宽握）",
+          "action_绳索面拉"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9060254355346823,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压",
+          "action_坐姿绳索划船（宽握）",
+          "action_绳索面拉"
+        ]
+      }
+    },
+    {
+      "id": "r37",
+      "category": "muscle_filter",
+      "question": "家里有哑铃怎么练肩",
+      "expected": [
+        "action_俯身哑铃反向飞鸟",
+        "action_哑铃侧平举",
+        "action_坐姿哑铃推举"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_d12adcad54170c1d",
+          "action_平板哑铃卧推",
+          "viewpoint_7a364b5171ada602",
+          "viewpoint_4b8889a0802d7248"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.2,
+        "ndcg": 0.18154179253735267,
+        "ids": [
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_66e58ef9f68dbbdd",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_f8513adebc45b650",
+          "action_哑铃侧平举"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_66e58ef9f68dbbdd",
+          "viewpoint_d12adcad54170c1d",
+          "viewpoint_56917164ee0f1385"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7122630665145961,
+        "ids": [
+          "action_哑铃前平举",
+          "action_坐姿哑铃推举",
+          "action_哑铃侧平举",
+          "action_单臂哑铃侧平举",
+          "action_俯身哑铃反向飞鸟"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7122630665145961,
+        "ids": [
+          "action_哑铃前平举",
+          "action_坐姿哑铃推举",
+          "action_哑铃侧平举",
+          "action_单臂哑铃侧平举",
+          "action_俯身哑铃反向飞鸟"
+        ]
+      }
+    },
+    {
+      "id": "r38",
+      "category": "muscle_filter",
+      "question": "徒手怎么练核心",
+      "expected": [
+        "action_侧平板支撑",
+        "action_卷腹",
+        "action_平板支撑"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_ce7cb9427f08f7e1",
+          "viewpoint_acdc55f70bf17824",
+          "viewpoint_d61c187f57e5fc9d",
+          "viewpoint_c5263befccc3d171"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_8cfaa714647bd07f",
+          "viewpoint_d84810649f205217",
+          "action_交替触肩平板支撑",
+          "action_杠铃农夫行走"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_8cfaa714647bd07f",
+          "viewpoint_ce7cb9427f08f7e1",
+          "viewpoint_d84810649f205217"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.6508205185601091,
+        "ids": [
+          "action_卷腹",
+          "action_反向卷腹",
+          "action_悬垂屈膝举腿",
+          "action_悬垂举腿",
+          "action_平板支撑"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.6508205185601091,
+        "ids": [
+          "action_卷腹",
+          "action_反向卷腹",
+          "action_悬垂屈膝举腿",
+          "action_悬垂举腿",
+          "action_平板支撑"
+        ]
+      }
+    },
+    {
+      "id": "r39",
+      "category": "muscle_filter",
+      "question": "不用杠铃怎么练胸",
+      "expected": [
+        "action_上斜哑铃卧推",
+        "action_俯卧撑（标准）",
+        "action_平板哑铃卧推",
+        "action_蝴蝶机夹胸"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d61c187f57e5fc9d",
+          "viewpoint_acdc55f70bf17824",
+          "action_窄距杠铃卧推",
+          "action_杠铃前平举",
+          "viewpoint_1a6c33f55006a2ca"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.25,
+        "mrr": 0.2,
+        "ndcg": 0.15101961822780524,
+        "ids": [
+          "action_平板杠铃卧推",
+          "viewpoint_4b8889a0802d7248",
+          "action_窄距杠铃卧推",
+          "viewpoint_ee22cc7647f5d449",
+          "action_平板哑铃卧推"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_窄距杠铃卧推",
+          "action_平板杠铃卧推",
+          "viewpoint_d61c187f57e5fc9d",
+          "viewpoint_4b8889a0802d7248",
+          "viewpoint_acdc55f70bf17824"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.75,
+        "mrr": 1.0,
+        "ndcg": 0.8318724637288826,
+        "ids": [
+          "action_平板哑铃卧推",
+          "action_蝴蝶机夹胸",
+          "action_俯卧撑（标准）",
+          "action_宽距俯卧撑",
+          "action_坐姿器械推胸"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.75,
+        "mrr": 1.0,
+        "ndcg": 0.8318724637288826,
+        "ids": [
+          "action_平板哑铃卧推",
+          "action_蝴蝶机夹胸",
+          "action_俯卧撑（标准）",
+          "action_宽距俯卧撑",
+          "action_坐姿器械推胸"
+        ]
+      }
+    },
+    {
+      "id": "r40",
+      "category": "muscle_filter",
+      "question": "新手练背的动作",
+      "expected": [
+        "action_坐姿绳索划船（宽握）",
+        "action_山羊挺身（背伸）",
+        "action_绳索面拉"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_北欧挺（北欧离心）",
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_6e43b913f992d67e",
+          "action_高脚杯深蹲",
+          "viewpoint_f02e7e2c8859e910"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "viewpoint_3e37b325020edabc",
+          "action_杠铃俯身划船（反手）",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_a5e8786928812d0a"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "action_北欧挺（北欧离心）",
+          "viewpoint_3e37b325020edabc",
+          "viewpoint_db9cc7acc75afad2",
+          "action_杠铃俯身划船（反手）"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压",
+          "action_坐姿绳索划船（宽握）",
+          "action_器械高位划船"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "ids": [
+          "action_坐姿绳索划船（窄握V把）",
+          "action_单臂绳索下拉",
+          "action_直臂绳索下压",
+          "action_坐姿绳索划船（宽握）",
+          "action_器械高位划船"
+        ]
+      }
+    },
+    {
+      "id": "r41",
+      "category": "muscle_filter",
+      "question": "高级练背动作有哪些",
+      "expected": [
+        "action_引体向上（宽握）",
+        "action_引体向上（窄握反握）",
+        "action_辅助引体向上（器械）"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_d12adcad54170c1d",
+          "viewpoint_d61c187f57e5fc9d",
+          "action_死虫式",
+          "action_卷腹"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_高位下拉（宽握正手）",
+          "viewpoint_9c3924cdcad4b716",
+          "viewpoint_c73bfa94bff74b5c",
+          "action_杠铃俯身划船（反手）",
+          "action_T杠划船"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "action_高位下拉（宽握正手）",
+          "viewpoint_db9cc7acc75afad2",
+          "viewpoint_9c3924cdcad4b716",
+          "viewpoint_d12adcad54170c1d",
+          "viewpoint_c73bfa94bff74b5c"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_辅助引体向上（器械）",
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）",
+          "action_澳式引体（史密斯反向划船）",
+          "action_传统硬拉"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_辅助引体向上（器械）",
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）",
+          "action_澳式引体（史密斯反向划船）",
+          "action_传统硬拉"
+        ]
+      }
+    },
+    {
+      "id": "r42",
+      "category": "filter_only",
+      "question": "新手动作有哪些",
+      "expected": [
+        "action_卷腹",
+        "action_哑铃交替弯举",
+        "action_哑铃侧平举",
+        "action_坐姿绳索划船（宽握）",
+        "action_平板支撑",
+        "action_绳索面拉",
+        "action_腿举"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d12adcad54170c1d",
+          "action_悬垂屈膝举腿",
+          "viewpoint_b88e26667d0ff206",
+          "viewpoint_6e43b913f992d67e",
+          "action_北欧挺（北欧离心）"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_10661a187af798d9",
+          "action_杠铃农夫行走",
+          "action_腕弯举（掌心向上）",
+          "viewpoint_d12adcad54170c1d",
+          "viewpoint_1ca5f0aa04288917"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d12adcad54170c1d",
+          "viewpoint_10661a187af798d9",
+          "action_杠铃农夫行走",
+          "action_悬垂屈膝举腿",
+          "action_腕弯举（掌心向上）"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.14285714285714285,
+        "mrr": 0.2,
+        "ndcg": 0.13120507751234178,
+        "ids": [
+          "action_坐姿器械肩推举",
+          "action_反向腕弯举（掌心向下）",
+          "action_杠铃农夫行走",
+          "action_腕弯举（掌心向上）",
+          "action_哑铃交替弯举"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.14285714285714285,
+        "mrr": 0.2,
+        "ndcg": 0.13120507751234178,
+        "ids": [
+          "action_坐姿器械肩推举",
+          "action_反向腕弯举（掌心向下）",
+          "action_杠铃农夫行走",
+          "action_腕弯举（掌心向上）",
+          "action_哑铃交替弯举"
+        ]
+      }
+    },
+    {
+      "id": "r43",
+      "category": "filter_only",
+      "question": "家里徒手训练动作",
+      "expected": [
+        "action_侧平板支撑",
+        "action_俯卧撑（标准）",
+        "action_卷腹",
+        "action_宽距俯卧撑",
+        "action_平板支撑"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_1ca5f0aa04288917",
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_3cdbf65702a485e5"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_acdc55f70bf17824",
+          "viewpoint_f02ae46f22605972",
+          "action_杠铃农夫行走",
+          "viewpoint_1ca5f0aa04288917",
+          "viewpoint_8cfaa714647bd07f"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_1ca5f0aa04288917",
+          "viewpoint_acdc55f70bf17824",
+          "viewpoint_de6b4d3add5158b5",
+          "viewpoint_f02ae46f22605972",
+          "viewpoint_af8ff003c358faf1"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6,
+        "mrr": 0.5,
+        "ndcg": 0.5147714448836774,
+        "ids": [
+          "action_交替触肩平板支撑",
+          "action_侧平板支撑",
+          "action_平板支撑",
+          "action_反向卷腹",
+          "action_俯卧撑（标准）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6,
+        "mrr": 0.5,
+        "ndcg": 0.5147714448836774,
+        "ids": [
+          "action_交替触肩平板支撑",
+          "action_侧平板支撑",
+          "action_平板支撑",
+          "action_反向卷腹",
+          "action_俯卧撑（标准）"
+        ]
+      }
+    },
+    {
+      "id": "r44",
+      "category": "filter_only",
+      "question": "用哑铃的动作推荐",
+      "expected": [
+        "action_上斜哑铃卧推",
+        "action_单臂哑铃划船",
+        "action_哑铃侧平举",
+        "action_哑铃箭步蹲（行走箭步蹲）",
+        "action_坐姿哑铃推举",
+        "action_平板哑铃卧推"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_9fc5f29db3d43dbd",
+          "action_悬垂举腿",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_d63e3b74b2d86430",
+          "action_绳索夹胸（低位）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.16666666666666666,
+        "mrr": 0.5,
+        "ndcg": 0.21398626473452756,
+        "ids": [
+          "viewpoint_56917164ee0f1385",
+          "action_坐姿哑铃推举",
+          "viewpoint_66e58ef9f68dbbdd",
+          "viewpoint_f8513adebc45b650",
+          "action_哑铃硬拉"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.16666666666666666,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.16958010263680806,
+        "ids": [
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_9fc5f29db3d43dbd",
+          "action_坐姿哑铃推举",
+          "action_悬垂举腿",
+          "viewpoint_66e58ef9f68dbbdd"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.5531464700081437,
+        "ids": [
+          "action_坐姿哑铃推举",
+          "action_平板哑铃卧推",
+          "action_哑铃前平举",
+          "action_俯身哑铃反向飞鸟",
+          "action_下斜哑铃卧推"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.5531464700081437,
+        "ids": [
+          "action_坐姿哑铃推举",
+          "action_平板哑铃卧推",
+          "action_哑铃前平举",
+          "action_俯身哑铃反向飞鸟",
+          "action_下斜哑铃卧推"
+        ]
+      }
+    },
+    {
+      "id": "r45",
+      "category": "filter_only",
+      "question": "高级训练动作推荐",
+      "expected": [
+        "action_传统硬拉",
+        "action_双杠臂屈伸（侧重胸）",
+        "action_引体向上（宽握）",
+        "action_杠铃低杠深蹲",
+        "action_杠铃高杠深蹲"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_d63e3b74b2d86430",
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_1ca5f0aa04288917",
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_3cdbf65702a485e5"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_8cfaa714647bd07f",
+          "viewpoint_3cdbf65702a485e5",
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_1ca5f0aa04288917"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_3cdbf65702a485e5",
+          "viewpoint_1ca5f0aa04288917",
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_8cfaa714647bd07f"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.8,
+        "mrr": 1.0,
+        "ndcg": 0.8687949224876582,
+        "ids": [
+          "action_杠铃低杠深蹲",
+          "action_杠铃高杠深蹲",
+          "action_双杠臂屈伸（侧重胸）",
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.8,
+        "mrr": 1.0,
+        "ndcg": 0.8687949224876582,
+        "ids": [
+          "action_杠铃低杠深蹲",
+          "action_杠铃高杠深蹲",
+          "action_双杠臂屈伸（侧重胸）",
+          "action_引体向上（宽握）",
+          "action_引体向上（窄握反握）"
+        ]
+      }
+    },
+    {
+      "id": "r46",
+      "category": "field_query",
+      "question": "平板杠铃卧推常见错误是什么",
+      "expected": [
+        "action_平板杠铃卧推"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21",
+          "viewpoint_4b8889a0802d7248",
+          "action_地板卧推（杠铃）",
+          "action_窄距杠铃卧推"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_4b8889a0802d7248",
+          "viewpoint_902486bcdb6e6e60",
+          "action_地板卧推（杠铃）",
+          "viewpoint_ef866dc1d07cff21",
+          "action_平板哑铃卧推"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_4b8889a0802d7248",
+          "viewpoint_ef866dc1d07cff21",
+          "action_地板卧推（杠铃）",
+          "viewpoint_198b709671049528",
+          "viewpoint_902486bcdb6e6e60"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_平板杠铃卧推",
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21",
+          "viewpoint_6e4d032a6c016576",
+          "viewpoint_2c56faf2a7a1c7f7"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_平板杠铃卧推",
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21",
+          "viewpoint_6e4d032a6c016576",
+          "viewpoint_2c56faf2a7a1c7f7"
+        ]
+      }
+    },
+    {
+      "id": "r47",
+      "category": "field_query",
+      "question": "杠铃高杠深蹲容易做错什么",
+      "expected": [
+        "action_杠铃高杠深蹲"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_208ebe6160b534c8",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_1f160e62dbff0147"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "ids": [
+          "viewpoint_633a23720af754cc",
+          "viewpoint_1f160e62dbff0147",
+          "action_杠铃高杠深蹲",
+          "viewpoint_983df7b877f3067a",
+          "action_杠铃前深蹲"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "viewpoint_633a23720af754cc",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_1f160e62dbff0147",
+          "viewpoint_208ebe6160b534c8",
+          "action_杠铃高杠深蹲"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃高杠深蹲",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_杠铃高杠深蹲",
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      }
+    },
+    {
+      "id": "r48",
+      "category": "field_query",
+      "question": "哑铃侧平举如何避免耸肩代偿",
+      "expected": [
+        "action_哑铃侧平举"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "ids": [
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_7029db5198d042ab",
+          "viewpoint_03a32f5093b3ad4f",
+          "action_哑铃侧平举"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_56917164ee0f1385"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_7029db5198d042ab"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_哑铃侧平举",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_03a32f5093b3ad4f"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "action_哑铃侧平举",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0",
+          "viewpoint_03a32f5093b3ad4f"
+        ]
+      }
+    },
+    {
+      "id": "r49",
+      "category": "field_query",
+      "question": "练肩容易耸肩代偿的常见错误",
+      "expected": [
+        "action_哑铃侧平举",
+        "action_坐姿哑铃推举",
+        "action_绳索侧平举"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "ids": [
+          "action_坐姿器械肩推举",
+          "action_俯身Y举",
+          "action_哑铃侧平举",
+          "action_站姿杠铃推举（颈前推）",
+          "viewpoint_64c5bf8dbea5f455"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "ids": [
+          "action_俯身Y举",
+          "action_凯索耸肩（Kelso Shrug）",
+          "action_哑铃侧平举",
+          "viewpoint_0039f90728c57e55",
+          "action_器械侧平举"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.5,
+        "ndcg": 0.2960819109658652,
+        "ids": [
+          "action_俯身Y举",
+          "action_哑铃侧平举",
+          "action_坐姿器械肩推举",
+          "action_凯索耸肩（Kelso Shrug）",
+          "viewpoint_0039f90728c57e55"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "ids": [
+          "action_俯身Y举",
+          "viewpoint_e0b586c47e07bf98",
+          "action_凯索耸肩（Kelso Shrug）",
+          "action_哑铃侧平举",
+          "viewpoint_0039f90728c57e55"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "mrr": 0.25,
+        "ndcg": 0.20210734650054757,
+        "ids": [
+          "action_俯身Y举",
+          "viewpoint_e0b586c47e07bf98",
+          "action_凯索耸肩（Kelso Shrug）",
+          "action_哑铃侧平举",
+          "viewpoint_0039f90728c57e55"
+        ]
+      }
+    },
+    {
+      "id": "r50",
+      "category": "field_query",
+      "question": "避免弓背圆腰的常见错误",
+      "expected": [
+        "action_传统硬拉",
+        "action_杠铃低杠深蹲",
+        "action_杠铃俯身划船（正手）",
+        "action_杠铃高杠深蹲",
+        "action_罗马尼亚硬拉（杠铃）"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.36005461457723403,
+        "ids": [
+          "action_Pendlay划船（垫高版）",
+          "action_传统硬拉",
+          "action_卷腹",
+          "action_杠铃高杠深蹲",
+          "action_辅助引体向上（器械）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.21398626473452756,
+        "ids": [
+          "action_卷腹",
+          "action_传统硬拉",
+          "action_坐姿绳索划船（宽握）",
+          "viewpoint_3e37b325020edabc",
+          "action_坐姿绳索划船（窄握V把）"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.21398626473452756,
+        "ids": [
+          "action_卷腹",
+          "action_传统硬拉",
+          "action_Pendlay划船（垫高版）",
+          "action_坐姿绳索划船（宽握）",
+          "viewpoint_3e37b325020edabc"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.5087403079104241,
+        "ids": [
+          "action_传统硬拉",
+          "action_T杠划船",
+          "action_杠铃俯身划船（正手）",
+          "action_Pendlay划船（垫高版）",
+          "action_坐姿绳索划船（宽握）"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.21398626473452756,
+        "ids": [
+          "action_T杠划船",
+          "action_杠铃俯身划船（正手）",
+          "action_Pendlay划船（垫高版）",
+          "action_山羊挺身（背伸）",
+          "action_器械反向飞鸟"
+        ]
+      }
+    },
+    {
+      "id": "r51",
+      "category": "viewpoint_speaker",
+      "question": "凯圣王对平板杠铃卧推的RPE和递进组有什么观点",
+      "expected": [
+        "viewpoint_2c56faf2a7a1c7f7"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_2c56faf2a7a1c7f7",
+          "viewpoint_7a364b5171ada602",
+          "viewpoint_3cbccc2b6f964bb4",
+          "viewpoint_37480842fca178bb",
+          "viewpoint_902486bcdb6e6e60"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_2c56faf2a7a1c7f7",
+          "viewpoint_3cbccc2b6f964bb4",
+          "viewpoint_7a364b5171ada602",
+          "viewpoint_44c45b63c6e75f24",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_2c56faf2a7a1c7f7",
+          "viewpoint_3cbccc2b6f964bb4",
+          "viewpoint_7a364b5171ada602",
+          "viewpoint_44c45b63c6e75f24",
+          "viewpoint_37480842fca178bb"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_2c56faf2a7a1c7f7",
+          "action_平板杠铃卧推",
+          "viewpoint_3cbccc2b6f964bb4",
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_2c56faf2a7a1c7f7",
+          "action_平板杠铃卧推",
+          "viewpoint_3cbccc2b6f964bb4",
+          "viewpoint_198b709671049528",
+          "viewpoint_ef866dc1d07cff21"
+        ]
+      }
+    },
+    {
+      "id": "r52",
+      "category": "viewpoint_speaker",
+      "question": "谭成义对杠铃高杠深蹲的肋骨控制有什么观点",
+      "expected": [
+        "viewpoint_aa4f051af8f80795"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_1f160e62dbff0147",
+          "viewpoint_271e153bce85530e",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_a1915e5a2fafacbb",
+          "viewpoint_b5234bf029308748",
+          "viewpoint_198b709671049528",
+          "viewpoint_ee22cc7647f5d449"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_aa4f051af8f80795",
+          "viewpoint_a1915e5a2fafacbb",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_b5234bf029308748",
+          "viewpoint_1f160e62dbff0147"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_aa4f051af8f80795",
+          "action_杠铃高杠深蹲",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_aa4f051af8f80795",
+          "action_杠铃高杠深蹲",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      }
+    },
+    {
+      "id": "r53",
+      "category": "viewpoint_speaker",
+      "question": "Jeff Nippard对窄距杠铃卧推的握距有什么观点",
+      "expected": [
+        "viewpoint_1a6c33f55006a2ca"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "viewpoint_5d07ecfad0eaa51e",
+          "action_窄距杠铃卧推",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_271e153bce85530e"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_bf0117fbe652e6e6"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_5d07ecfad0eaa51e",
+          "viewpoint_83272555dd11378a",
+          "action_窄距杠铃卧推"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "action_窄距杠铃卧推",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_56917164ee0f1385"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1a6c33f55006a2ca",
+          "action_窄距杠铃卧推",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_83272555dd11378a",
+          "viewpoint_56917164ee0f1385"
+        ]
+      }
+    },
+    {
+      "id": "r54",
+      "category": "viewpoint_speaker",
+      "question": "Jeff Nippard对上斜哑铃卧推倾角有什么观点",
+      "expected": [
+        "viewpoint_1045ea0c2f96edc0"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1045ea0c2f96edc0",
+          "viewpoint_240b688511af297c",
+          "viewpoint_f1657cf55720e36b",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_ee22cc7647f5d449"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1045ea0c2f96edc0",
+          "viewpoint_240b688511af297c",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_16929b5cbfa681db"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1045ea0c2f96edc0",
+          "viewpoint_240b688511af297c",
+          "viewpoint_902486bcdb6e6e60",
+          "viewpoint_56917164ee0f1385",
+          "viewpoint_f1657cf55720e36b"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1045ea0c2f96edc0",
+          "action_上斜哑铃卧推",
+          "viewpoint_ee22cc7647f5d449",
+          "viewpoint_240b688511af297c",
+          "viewpoint_f1657cf55720e36b"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1045ea0c2f96edc0",
+          "action_上斜哑铃卧推",
+          "viewpoint_ee22cc7647f5d449",
+          "viewpoint_240b688511af297c",
+          "viewpoint_f1657cf55720e36b"
+        ]
+      }
+    },
+    {
+      "id": "r55",
+      "category": "viewpoint_speaker",
+      "question": "好人松松怎么看传统硬拉的神经消耗和频率",
+      "expected": [
+        "viewpoint_94f88cfe36936b6f"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_94f88cfe36936b6f",
+          "viewpoint_bddfc5cdc667245e",
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_ed62f79e8fa6f1bc"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_94f88cfe36936b6f",
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_bddfc5cdc667245e",
+          "viewpoint_a2f5dd03473d39c8",
+          "viewpoint_af8ff003c358faf1"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_94f88cfe36936b6f",
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_bddfc5cdc667245e",
+          "viewpoint_a2f5dd03473d39c8",
+          "viewpoint_7d51187033e3e7e4"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_94f88cfe36936b6f",
+          "action_传统硬拉",
+          "viewpoint_a2f5dd03473d39c8",
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_bddfc5cdc667245e"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_94f88cfe36936b6f",
+          "action_传统硬拉",
+          "viewpoint_a2f5dd03473d39c8",
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_bddfc5cdc667245e"
+        ]
+      }
+    },
+    {
+      "id": "r56",
+      "category": "viewpoint_speaker",
+      "question": "凯圣王对哑铃侧平举避免斜方代偿有什么观点",
+      "expected": [
+        "viewpoint_03a32f5093b3ad4f"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_7029db5198d042ab",
+          "viewpoint_0c44081d7d9d3d50",
+          "viewpoint_55e5ec03aa8f442b"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_0c44081d7d9d3d50",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_7029db5198d042ab",
+          "viewpoint_b8e99da44ae22e0d"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_0c44081d7d9d3d50",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_7029db5198d042ab",
+          "viewpoint_55e5ec03aa8f442b"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_03a32f5093b3ad4f",
+          "action_哑铃侧平举",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_03a32f5093b3ad4f",
+          "action_哑铃侧平举",
+          "viewpoint_55e5ec03aa8f442b",
+          "viewpoint_b8e99da44ae22e0d",
+          "viewpoint_dcddf0d3f81f68f0"
+        ]
+      }
+    },
+    {
+      "id": "r57",
+      "category": "viewpoint_speaker",
+      "question": "谭成义对杠铃俯身划船的俯身角度有什么观点",
+      "expected": [
+        "viewpoint_d2b35fd160b9dff2"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_d2b35fd160b9dff2",
+          "viewpoint_a5e8786928812d0a",
+          "viewpoint_2fe21f95e75481eb",
+          "viewpoint_bcfa73812f8d1cbb",
+          "viewpoint_3896b6aeb22d0a03"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "ids": [
+          "viewpoint_a5e8786928812d0a",
+          "viewpoint_bcfa73812f8d1cbb",
+          "viewpoint_d2b35fd160b9dff2",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_64c5bf8dbea5f455"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_a5e8786928812d0a",
+          "viewpoint_d2b35fd160b9dff2",
+          "viewpoint_bcfa73812f8d1cbb",
+          "viewpoint_2fe21f95e75481eb",
+          "viewpoint_686c7f308ff2ac69"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_d2b35fd160b9dff2",
+          "action_杠铃俯身划船（正手）",
+          "action_杠铃俯身划船（反手）",
+          "viewpoint_a5e8786928812d0a",
+          "viewpoint_bcfa73812f8d1cbb"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_d2b35fd160b9dff2",
+          "action_杠铃俯身划船（正手）",
+          "action_杠铃俯身划船（反手）",
+          "viewpoint_a5e8786928812d0a",
+          "viewpoint_bcfa73812f8d1cbb"
+        ]
+      }
+    },
+    {
+      "id": "r58",
+      "category": "viewpoint_speaker",
+      "question": "好人松松怎么看自然训练者的容量上限和deload",
+      "expected": [
+        "viewpoint_1d982b301757ff16",
+        "viewpoint_633a23720af754cc"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_1d982b301757ff16",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_4e58d308755b90b3",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_7d51187033e3e7e4"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "viewpoint_1d982b301757ff16",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_af8ff003c358faf1",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_232c28326b52fa1a"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8772153153380493,
+        "ids": [
+          "viewpoint_1d982b301757ff16",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_af8ff003c358faf1"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8772153153380493,
+        "ids": [
+          "viewpoint_1d982b301757ff16",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_4e58d308755b90b3"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8772153153380493,
+        "ids": [
+          "viewpoint_1d982b301757ff16",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_7581beb560450c4e",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_4e58d308755b90b3"
+        ]
+      }
+    },
+    {
+      "id": "r59",
+      "category": "viewpoint_speaker",
+      "question": "凯圣王如何看待动作质量与重量数字",
+      "expected": [
+        "viewpoint_2c56faf2a7a1c7f7",
+        "viewpoint_cc9c06d225092d0d"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_2c56faf2a7a1c7f7",
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_857067498adc58a8",
+          "viewpoint_355b80a819419328"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_d63e3b74b2d86430",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_5a7def5a370fa15c",
+          "viewpoint_a1dc4af850ac66c3"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "ids": [
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_d63e3b74b2d86430",
+          "viewpoint_2c56faf2a7a1c7f7",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_03a32f5093b3ad4f"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_a1dc4af850ac66c3",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_f1657cf55720e36b"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "ids": [
+          "viewpoint_cc9c06d225092d0d",
+          "viewpoint_03a32f5093b3ad4f",
+          "viewpoint_a1dc4af850ac66c3",
+          "viewpoint_7d51187033e3e7e4",
+          "viewpoint_f1657cf55720e36b"
+        ]
+      }
+    },
+    {
+      "id": "r60",
+      "category": "muscle_anatomy",
+      "question": "胸小肌的位置和功能是什么",
+      "expected": [
+        "muscle_胸小肌"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_胸小肌",
+          "muscle_胸大肌上束",
+          "muscle_胸大肌中束",
+          "muscle_胸大肌下束",
+          "muscle_胸内侧"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_胸小肌",
+          "muscle_胸大肌",
+          "muscle_胸内侧",
+          "muscle_胸大肌中束",
+          "muscle_胸大肌上束"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_胸小肌",
+          "muscle_胸大肌上束",
+          "muscle_胸大肌中束",
+          "muscle_胸内侧",
+          "muscle_胸大肌"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_胸小肌",
+          "muscle_胸大肌上束",
+          "muscle_胸大肌中束",
+          "muscle_胸内侧",
+          "muscle_胸大肌下束"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_胸小肌",
+          "muscle_胸大肌上束",
+          "muscle_胸大肌中束",
+          "muscle_胸内侧",
+          "muscle_胸大肌下束"
+        ]
+      }
+    },
+    {
+      "id": "r61",
+      "category": "muscle_anatomy",
+      "question": "前锯肌的功能是什么",
+      "expected": [
+        "muscle_前锯肌"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "ids": [
+          "viewpoint_524401f78467106a",
+          "muscle_前锯肌",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "viewpoint_857067498adc58a8",
+          "viewpoint_271e153bce85530e"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_前锯肌",
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "muscle_三角肌前束",
+          "muscle_前臂伸肌群"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_前锯肌",
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "muscle_三角肌前束",
+          "viewpoint_857067498adc58a8"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_前锯肌",
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "action_杠铃前深蹲",
+          "muscle_三角肌前束"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_前锯肌",
+          "viewpoint_524401f78467106a",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "action_杠铃前深蹲",
+          "muscle_三角肌前束"
+        ]
+      }
+    },
+    {
+      "id": "r62",
+      "category": "muscle_anatomy",
+      "question": "菱形肌有什么作用",
+      "expected": [
+        "muscle_菱形肌"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_菱形肌",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_0039f90728c57e55",
+          "action_俯身哑铃反向飞鸟",
+          "action_坐姿绳索划船（宽握）"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_菱形肌",
+          "muscle_竖脊肌",
+          "action_俯身哑铃反向飞鸟",
+          "muscle_腹横肌",
+          "muscle_中斜方肌"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_菱形肌",
+          "action_俯身哑铃反向飞鸟",
+          "muscle_竖脊肌",
+          "viewpoint_686c7f308ff2ac69",
+          "viewpoint_0039f90728c57e55"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_菱形肌",
+          "action_俯身哑铃反向飞鸟",
+          "action_坐姿绳索划船（宽握）",
+          "action_绳索面拉",
+          "action_器械反向飞鸟"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "ids": [
+          "muscle_菱形肌",
+          "action_俯身哑铃反向飞鸟",
+          "action_坐姿绳索划船（宽握）",
+          "action_绳索面拉",
+          "action_器械反向飞鸟"
+        ]
+      }
+    },
+    {
+      "id": "r63",
+      "category": "semantic_general",
+      "question": "深蹲伤膝盖吗",
+      "expected": [
+        "action_杠铃高杠深蹲",
+        "action_高脚杯深蹲",
+        "viewpoint_208ebe6160b534c8",
+        "viewpoint_633a23720af754cc",
+        "viewpoint_aa4f051af8f80795"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.8,
+        "mrr": 1.0,
+        "ndcg": 0.830419897363192,
+        "ids": [
+          "action_高脚杯深蹲",
+          "viewpoint_208ebe6160b534c8",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_633a23720af754cc",
+          "action_杠铃高杠深蹲"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.16958010263680806,
+        "ids": [
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_7ef24189df2915e3",
+          "action_高脚杯深蹲",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_b88e26667d0ff206"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.48522855511632257,
+        "ids": [
+          "action_高脚杯深蹲",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_7ef24189df2915e3",
+          "viewpoint_208ebe6160b534c8",
+          "viewpoint_983df7b877f3067a"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.6,
+        "mrr": 1.0,
+        "ndcg": 0.639945385422766,
+        "ids": [
+          "action_高脚杯深蹲",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_208ebe6160b534c8",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_633a23720af754cc"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.6,
+        "mrr": 1.0,
+        "ndcg": 0.639945385422766,
+        "ids": [
+          "action_高脚杯深蹲",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_208ebe6160b534c8",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_633a23720af754cc"
+        ]
+      }
+    },
+    {
+      "id": "r64",
+      "category": "semantic_general",
+      "question": "深蹲和硬拉哪个好",
+      "expected": [
+        "action_传统硬拉",
+        "action_杠铃高杠深蹲",
+        "viewpoint_1f160e62dbff0147",
+        "viewpoint_633a23720af754cc",
+        "viewpoint_94f88cfe36936b6f"
+      ],
+      "BM25": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_1924da9320b744cb",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_b88e26667d0ff206",
+          "action_安德森深蹲（安全架底位启动深蹲）",
+          "viewpoint_5b0f47962b734ad4"
+        ]
+      },
+      "Vector": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_b5234bf029308748",
+          "viewpoint_502f31be80ad31cb",
+          "viewpoint_268f8659d191afe1",
+          "viewpoint_c93548d23a321670"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "ids": [
+          "viewpoint_3eeab0826d2d57a2",
+          "viewpoint_1924da9320b744cb",
+          "viewpoint_b5234bf029308748",
+          "viewpoint_b73f352de7ee4170",
+          "viewpoint_502f31be80ad31cb"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.38356636737133565,
+        "ids": [
+          "viewpoint_b5234bf029308748",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_1f160e62dbff0147",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.38356636737133565,
+        "ids": [
+          "viewpoint_b5234bf029308748",
+          "viewpoint_633a23720af754cc",
+          "viewpoint_1f160e62dbff0147",
+          "viewpoint_983df7b877f3067a",
+          "viewpoint_208ebe6160b534c8"
+        ]
+      }
+    },
+    {
+      "id": "r65",
+      "category": "semantic_general",
+      "question": "圆肩怎么办",
+      "expected": [
+        "action_俯身Y举",
+        "action_前锯肌绳索前推（Serratus Punch）",
+        "action_绳索面拉",
+        "muscle_胸小肌"
+      ],
+      "BM25": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6366824387328317,
+        "ids": [
+          "muscle_胸小肌",
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "viewpoint_db47d165e6d37529",
+          "viewpoint_524401f78467106a",
+          "viewpoint_755fc01ffd1d8aaa"
+        ]
+      },
+      "Vector": {
+        "hit": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.5413996682199069,
+        "ids": [
+          "action_俯身Y举",
+          "action_绳索侧平举",
+          "action_器械侧平举",
+          "viewpoint_0039f90728c57e55",
+          "action_前锯肌绳索前推（Serratus Punch）"
+        ]
+      },
+      "Hybrid RRF": {
+        "hit": 1.0,
+        "recall": 0.75,
+        "mrr": 1.0,
+        "ndcg": 0.8318724637288826,
+        "ids": [
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "action_俯身Y举",
+          "muscle_胸小肌",
+          "action_绳索侧平举",
+          "action_器械侧平举"
+        ]
+      },
+      "Full (no field)": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9047172294870751,
+        "ids": [
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "action_单臂绳索下拉",
+          "action_绳索面拉",
+          "action_俯身Y举",
+          "muscle_胸小肌"
+        ]
+      },
+      "Full retrieval": {
+        "hit": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9047172294870751,
+        "ids": [
+          "action_前锯肌绳索前推（Serratus Punch）",
+          "action_单臂绳索下拉",
+          "action_绳索面拉",
+          "action_俯身Y举",
+          "muscle_胸小肌"
         ]
       }
     }

@@ -95,6 +95,9 @@ class Retriever:
             ):
                 continue
             equipment = meta.get("equipment")
+            if filters.get("prefer_bodyweight"):
+                if meta.get("kind") != "action" or equipment != "自重":
+                    continue
             if (
                 "equipment_include" in filters
                 and equipment not in filters["equipment_include"]
@@ -107,10 +110,23 @@ class Retriever:
                 continue
             if "body_parts" in filters:
                 part = meta.get("part") or meta.get("group") or ""
-                prefixes = [
-                    bp[:2].removesuffix("肌") for bp in filters["body_parts"]
+                part_tokens_map = {
+                    "胸部肌群": ("胸",),
+                    "背部肌群": ("背",),
+                    "肩部肌群": ("肩",),
+                    "手臂肌群": ("手臂",),
+                    "腿部肌群": ("腿",),
+                    "臀部": ("臀", "腿"),
+                    "核心肌群": ("核心", "腹"),
+                }
+                tokens = [
+                    tok
+                    for bp in filters["body_parts"]
+                    for tok in part_tokens_map.get(
+                        bp, (bp[:2].removesuffix("肌"),)
+                    )
                 ]
-                if not any(prefix and prefix in part for prefix in prefixes):
+                if not any(token and token in part for token in tokens):
                     continue
             kept.append(doc_id)
         if relax and ids and not kept:
@@ -246,9 +262,9 @@ class Retriever:
                 )
                 trace["vector_ids"] = vec_ids
                 vec_ids = self._filter_by_meta(
-                    vec_ids, rq.filters, relax=True
+                    vec_ids, rq.filters, relax=not ids
                 )
-                ids = rrf([ids, vec_ids])
+                ids = rrf([ids, vec_ids]) if vec_ids else ids
             ids = self._prefer_bodyweight(dedup(ids), rq.filters)
 
         elif intent == Intent.FILTER:
@@ -256,14 +272,22 @@ class Retriever:
                 rq.raw,
                 self.embeddings,
                 self.vector_store,
-                k=top_k * 4,
+                k=top_k * 6,
             )
-            bm_ids = bm25_recall(rq.raw, self.bm25, k=top_k * 4)
+            bm_ids = bm25_recall(rq.raw, self.bm25, k=top_k * 6)
             trace["vector_ids"] = vec_ids
             trace["bm25_ids"] = bm_ids
             ids = rrf([vec_ids, bm_ids])
             ids = self._filter_by_meta(ids, rq.filters)
-            ids = dedup(ids)
+            if len(ids) < top_k:
+                all_action_ids = [
+                    doc_id
+                    for doc_id, doc in self.id_to_doc.items()
+                    if doc.get("meta", {}).get("kind") == "action"
+                ]
+                extra_ids = self._filter_by_meta(all_action_ids, rq.filters)
+                ids = dedup(ids + extra_ids)
+            ids = self._prefer_bodyweight(dedup(ids), rq.filters)
 
         else:
             vec_ids = vector(
@@ -314,20 +338,49 @@ class Retriever:
                     for action_id in entity.ids
                 ]
             related_viewpoints = []
-            # Attach only opinions belonging to the primary action.
+            # Attach only opinions belonging to the primary action, prioritizing mentioned speakers.
+            query_lower = rq.raw.lower()
             for action_id in ranked_action_ids[:1]:
+                candidates = []
                 for doc_id, doc in self.id_to_doc.items():
                     meta = doc.get("meta", {})
                     if (
                         meta.get("kind") == "viewpoint"
                         and meta.get("action_id") == action_id
                     ):
-                        related_viewpoints.append(doc_id)
+                        speaker = str(
+                            doc.get("payload", {}).get("speaker", "")
+                        ).strip()
+                        speaker_match = bool(
+                            speaker and speaker.lower() in query_lower
+                        )
+                        candidates.append((speaker_match, doc_id))
+                candidates.sort(key=lambda item: not item[0])
+                related_viewpoints.extend(doc_id for _, doc_id in candidates)
                 if len(related_viewpoints) >= viewpoint_limit:
                     break
             related_viewpoints = related_viewpoints[:viewpoint_limit]
             if related_viewpoints:
-                ids = dedup(ids[:1] + related_viewpoints + ids[1:])
+                has_speaker_hit = any(
+                    str(
+                        self.id_to_doc.get(vp_id, {})
+                        .get("payload", {})
+                        .get("speaker", "")
+                    ).strip().lower()
+                    in query_lower
+                    for vp_id in related_viewpoints
+                    if self.id_to_doc.get(vp_id, {})
+                    .get("payload", {})
+                    .get("speaker", "")
+                )
+                asks_viewpoint = any(
+                    word in rq.raw
+                    for word in ("观点", "怎么看", "如何看待", "看法", "建议")
+                )
+                if has_speaker_hit and asks_viewpoint:
+                    ids = dedup(related_viewpoints[:1] + ids[:1] + related_viewpoints[1:] + ids[1:])
+                else:
+                    ids = dedup(ids[:1] + related_viewpoints + ids[1:])
 
         final_docs = [
             self.id_to_doc[doc_id]
